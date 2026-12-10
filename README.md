@@ -134,7 +134,13 @@ Meu foco profissional está em problemas que envolvem **dados, estatística, mod
 
 Projetos voltados à **análise, modelagem, previsão e exploração de dados**, com foco em transformar dados em conhecimento e apoiar decisões.
 
-> Esta área é o foco principal para novos projetos de Data Science, Machine Learning, estatística e modelagem quantitativa.
+**Projetos demonstrativos em destaque**
+
+- [Predição de Óbitos](https://github.com/digostts/predicao-obitos) — pipeline exploratório com série mensal sintética, validação temporal e documentação de um fluxo conceitual em Alteryx.
+- [Previsão de Gastos](https://github.com/digostts/predicao-gastos-empresa) — consolidação de despesas fictícias e simulação de cenários para planejamento orçamentário.
+- [Simulação de Cenários para Ativos](https://github.com/digostts/predicao-valor-acao) — análise de retornos e volatilidade em uma série de preços inteiramente sintética.
+
+Os três repositórios são versões beta independentes, com dados artificiais e documentação das limitações. Não contêm dados empresariais, institucionais ou pessoais.
 
 ### 📊 Business Intelligence
 
