@@ -1,7 +1,7 @@
 <h1 align="center">Rodrigo Santos</h1>
 
 <p align="center">
-  <strong>Analista de BI | Ciência de Dados &amp; IA</strong>
+  <strong>BI & Analytics | Data Science | IA e Automação</strong>
 </p>
 
 <p align="center">
