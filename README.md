@@ -1,7 +1,7 @@
 <h1 align="center">Rodrigo Santos</h1>
 
 <p align="center">
-  <strong>Data Scientist | Data Analyst | Business Intelligence</strong>
+  <strong>Analista de BI | Ciência de Dados &amp; IA</strong>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Cientista de Dados e Analista de Dados**, com experiência em **Business Intelligence, análise de dados, modelagem, automação e desenvolvimento de soluções orientadas a dados**.
+Sou profissional de **Business Intelligence e Analytics**, com atuação em **análise de dados, modelagem, automação e desenvolvimento de soluções orientadas a dados**.
 
 Atuo na transformação de dados em **informações, análises e soluções** capazes de apoiar decisões estratégicas e operacionais, combinando conhecimento técnico, visão de negócio e experiência prática em ambientes de dados.
 
@@ -128,52 +128,47 @@ Meu foco profissional está em problemas que envolvem **dados, estatística, mod
 
 ---
 
-## 📈 Projetos em Destaque
+## 📈 Projetos do Portfólio
 
-### 🔬 Data Science & Analytics
+Os projetos abaixo seguem a mesma organização e os mesmos nomes apresentados no [portfólio online](https://digostts.github.io/index.html#projetos). Cada item possui uma página própria com seu contexto, objetivo e escopo. Quando há repositório público, o link para o código também está disponível.
 
-Projetos voltados à **análise, modelagem, previsão e exploração de dados**, com foco em transformar dados em conhecimento e apoiar decisões.
+### 📊 Dashboards
 
-**Projetos demonstrativos em destaque**
+| Projeto | Descrição | Tecnologias / foco |
+|---|---|---|
+| [Carnaval](https://digostts.github.io/projeto.html?id=carnaval) | Painel estratégico para monitoramento dos atendimentos de saúde durante o Carnaval, com indicadores operacionais e suporte à decisão em saúde pública. | Qlik Sense · Saúde · Monitoramento |
+| [Tuberculose](https://digostts.github.io/projeto.html?id=tuberculose) | Dashboard de acompanhamento epidemiológico e operacional da tuberculose, apoiando o monitoramento de casos e ações de busca ativa. | Qlik Sense · Saúde Pública · Busca Ativa |
+| [Saúde Coletiva](https://digostts.github.io/projeto.html?id=saude-coletiva) | Dashboard desenvolvido em Python para análise de indicadores, tendências e informações de saúde coletiva. | Python · Saúde Coletiva · Análise de Dados |
+| [Planejamento de Recursos para Veículos](https://digostts.github.io/projeto.html?id=planejamento-recursos) | Dashboard para análise de pessoas planejadas, alocadas e efetivas em projetos, apoiando o planejamento de capacidade e demanda em ambiente automotivo. | Power BI · DAX · Gestão de Pessoas |
+| [PMO da equipe de desenvolvimento de dados](https://digostts.github.io/projeto.html?id=pmo-dados) | Dashboard para acompanhamento de projetos, entregas, indicadores e desempenho de uma equipe de desenvolvimento de dados. | Tableau · PMO · Gestão |
 
-- [Predição de Óbitos](https://github.com/digostts/predicao-obitos) — pipeline exploratório com série mensal sintética, validação temporal e documentação de um fluxo conceitual em Alteryx.
-- [Previsão de Gastos](https://github.com/digostts/predicao-gastos-empresa) — consolidação de despesas fictícias e simulação de cenários para planejamento orçamentário.
-- [Simulação de Cenários para Ativos](https://github.com/digostts/predicao-valor-acao) — análise de retornos e volatilidade em uma série de preços inteiramente sintética.
+### 🔬 Predições & Análise Quantitativa
 
-Os três repositórios são versões beta independentes, com dados artificiais e documentação das limitações. Não contêm dados empresariais, institucionais ou pessoais.
+Projetos demonstrativos em versão beta, construídos com bases artificiais para documentar etapas de preparação, análise, validação e simulação. **Os dados não representam pessoas, empresas, instituições ou ativos reais.**
 
-### 📊 Business Intelligence
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Predição de Óbitos](https://digostts.github.io/projeto.html?id=obitos-predicao) · [Código](https://github.com/digostts/predicao-obitos) | Pipeline exploratório de série temporal mensal sintética, com validação cronológica, avaliação por MAE e projeção linear de curto prazo. O fluxo Alteryx está documentado conceitualmente; o processamento executável desta versão é em Python. | Python · Pandas · NumPy · Matplotlib · Séries temporais |
+| [Previsão de Gastos](https://digostts.github.io/projeto.html?id=previsao-gasto-empresa) · [Código](https://github.com/digostts/predicao-gastos-empresa) | Consolidação de despesas fictícias por categoria e simulação de cenários para demonstrar uma abordagem inicial de planejamento orçamentário. | Python · Pandas · NumPy · Matplotlib · Modelagem de cenários |
+| [Simulação de Cenários para Ativos](https://digostts.github.io/projeto.html?id=previsao-valor-acao) · [Código](https://github.com/digostts/predicao-valor-acao) | Análise de retornos e volatilidade em uma série sintética de preços, com construção de trajetórias hipotéticas para estudo quantitativo. | Python · Pandas · NumPy · Matplotlib · Análise quantitativa |
 
-**Mashup da Saúde — Qlik Sense**  
-Solução analítica para exploração de informações e indicadores estratégicos em ambiente web.
+### 🧩 Aplicativos
 
-**Painel de Gestão de Atendimentos no Carnaval — Qlik Sense**  
-Dashboard desenvolvido para acompanhamento operacional e monitoramento de indicadores em período de alta demanda.
+| Projeto | Descrição | Tecnologias / foco |
+|---|---|---|
+| [ZapFlow](https://digostts.github.io/projeto.html?id=zapflow) · [Código](https://github.com/digostts/ZapFlow) | Aplicativo desktop para organizar e apoiar comunicações em escala pelo WhatsApp Web a partir de dados estruturados em planilhas. | Python · Excel · WhatsApp Web · Automação |
+| [HoraCerta](https://digostts.github.io/projeto.html?id=horacerta) | Aplicativo para consulta, simulação e acompanhamento de banco de horas, com foco em organização e produtividade. | Gestão · Banco de Horas · Produtividade |
+| [FlowProject](https://digostts.github.io/projeto.html?id=flowproject) · [Código](https://github.com/digostts/FlowProject) | Workspace web para gerenciar projetos de BI, análise, ciência de dados e programação, centralizando demandas, prioridades, prazos e acompanhamento em Kanban. | HTML5 · CSS3 · JavaScript · Kanban |
 
-**Painel Executivo de Planejamento de Recursos — Power BI**  
-Solução de análise e visualização executiva para apoio ao planejamento e acompanhamento de recursos.
+### ⚙️ Automações
 
-### ⚙️ Automação & Data Engineering
+| Projeto | Descrição | Tecnologias / foco |
+|---|---|---|
+| [Governança de Acesso com Power Platform](https://digostts.github.io/projeto.html?id=governanca-acesso) | Fluxo de gestão de acessos, perfis e aprovações integrado ao ecossistema Microsoft. | Power Apps · Power Automate · Microsoft Lists |
+| [Preenchimento de Formulários em Massa](https://digostts.github.io/projeto.html?id=preenchimento-formularios) | Automação para preencher e submeter formulários online a partir de informações organizadas em planilhas. | Automação · Planilhas · Formulários Online |
+| [Disparo de E-mails em Massa](https://digostts.github.io/projeto.html?id=disparo-email-massa) | Automação de comunicações recorrentes com personalização de conteúdo a partir de dados estruturados em planilhas. | Automação · E-mail · Planilhas |
 
-**Hub de Dashboards — Power Apps + Power Automate**  
-Aplicação para centralização, organização e acesso a soluções analíticas.
-
-**Fluxo de Coberturas Vacinais — Alteryx**  
-Fluxo automatizado para tratamento, consolidação e análise de dados relacionados à cobertura vacinal.
-
-**Automação de Mensagens — Python**  
-Automação de processos de comunicação utilizando Python e parametrização baseada em Excel.
-
-### 🧩 Qlik Sense & Desenvolvimento
-
-**Extensão de Alertas — Qlik Sense**  
-Extensão customizada para implementação de alertas visuais em aplicações analíticas.
-
-**Extensão de Filtro Flutuante — Qlik Sense**  
-Componente customizado para melhorar a interação e experiência de filtragem em aplicações Qlik Sense.
-
-**Tema Personalizado — Qlik Sense**  
-Tema desenvolvido para padronização visual e identidade das aplicações analíticas.
+[Ver todos os projetos no portfólio →](https://digostts.github.io/index.html#projetos)
 
 ---
 
