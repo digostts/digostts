@@ -128,6 +128,23 @@ Meu foco profissional está em problemas que envolvem **dados, estatística, mod
 
 ---
 
+## 🔭 Desenvolvimento Profissional
+
+Minha atuação profissional já está direcionada a **Data Science, Data Analytics e Business Intelligence**. O próximo passo é aprofundar a especialização em problemas quantitativos mais complexos, ampliando competências em:
+
+- Inteligência Artificial
+- Machine Learning
+- Estatística aplicada
+- Modelagem preditiva
+- Séries temporais
+- Modelagem quantitativa
+- Otimização
+- Análise de risco e incerteza
+
+O objetivo é combinar minha experiência em **dados e negócio** com maior profundidade em **modelagem estatística, métodos quantitativos e tomada de decisão baseada em dados**.
+
+---
+
 ## 📈 Projetos do Portfólio
 
 Os projetos abaixo seguem a mesma organização e os mesmos nomes apresentados no [portfólio online](https://digostts.github.io/index.html#projetos). Cada item possui uma página própria com seu contexto, objetivo e escopo. Quando há repositório público, o link para o código também está disponível.
@@ -167,25 +184,6 @@ Projetos demonstrativos em versão beta, construídos com bases artificiais para
 | [Governança de Acesso com Power Platform](https://digostts.github.io/projeto.html?id=governanca-acesso) | Fluxo de gestão de acessos, perfis e aprovações integrado ao ecossistema Microsoft. | Power Apps · Power Automate · Microsoft Lists |
 | [Preenchimento de Formulários em Massa](https://digostts.github.io/projeto.html?id=preenchimento-formularios) | Automação para preencher e submeter formulários online a partir de informações organizadas em planilhas. | Automação · Planilhas · Formulários Online |
 | [Disparo de E-mails em Massa](https://digostts.github.io/projeto.html?id=disparo-email-massa) | Automação de comunicações recorrentes com personalização de conteúdo a partir de dados estruturados em planilhas. | Automação · E-mail · Planilhas |
-
-[Ver todos os projetos no portfólio →](https://digostts.github.io/index.html#projetos)
-
----
-
-## 🔭 Desenvolvimento Profissional
-
-Minha atuação profissional já está direcionada a **Data Science, Data Analytics e Business Intelligence**. O próximo passo é aprofundar a especialização em problemas quantitativos mais complexos, ampliando competências em:
-
-- Inteligência Artificial
-- Machine Learning
-- Estatística aplicada
-- Modelagem preditiva
-- Séries temporais
-- Modelagem quantitativa
-- Otimização
-- Análise de risco e incerteza
-
-O objetivo é combinar minha experiência em **dados e negócio** com maior profundidade em **modelagem estatística, métodos quantitativos e tomada de decisão baseada em dados**.
 
 ---
 
